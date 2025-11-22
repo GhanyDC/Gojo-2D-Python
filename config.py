@@ -1,0 +1,5 @@
+DISPLAY_WIDTH = 700
+DISPLAY_HEIGHT = 700
+FPS = 60
+BACKGROUND_COLOR = (0, 0, 0, 1)  # Black background
+GRID_SIZE = 142 # 100x100 pixels
